@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Infografía: Clima Organizacional 2023 vs 2025</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f7f9;
+            color: #333;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+        }
+        .container {
+            max-width: 1000px;
+            margin: auto;
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        header {
+            text-align: center;
+            margin-bottom: 30px;
+            color: #1a3c6e;
+        }
+        h1 {
+            font-size: 28px;
+            margin-bottom: 10px;
+        }
+        .subtitle {
+            font-size: 18px;
+            color: #555;
+            margin-bottom: 20px;
+        }
+        .summary-box {
+            background: #e6f2ff;
+            border-left: 5px solid #1a3c6e;
+            padding: 15px;
+            margin-bottom: 30px;
+            border-radius: 0 8px 8px 0;
+            font-size: 16px;
+        }
+        .chart-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+            margin: 30px 0;
+        }
+        .bar-chart {
+            width: 45%;
+            min-width: 300px;
+            background: #f9f9f9;
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        }
+        .chart-title {
+            text-align: center;
+            font-weight: 600;
+            color: #1a3c6e;
+            margin-bottom: 15px;
+            font-size: 18px;
+        }
+        .bar-group {
+            margin-bottom: 15px;
+        }
+        .bar-label {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 5px;
+            font-size: 14px;
+        }
+        .bar {
+            height: 20px;
+            border-radius: 10px;
+            position: relative;
+            margin-bottom: 8px;
+        }
+        .bar-2023 {
+            background-color: #4a90e2;
+        }
+        .bar-2025 {
+            background-color: #50c878;
+        }
+        .legend {
+            display: flex;
+            justify-content: center;
+            margin-top: 20px;
+            font-size: 14px;
+        }
+        .legend-item {
+            display: flex;
+            align-items: center;
+            margin: 0 15px;
+        }
+        .legend-color {
+            width: 15px;
+            height: 15px;
+            border-radius: 3px;
+            margin-right: 5px;
+        }
+        .legend-2023 {
+            background-color: #4a90e2;
+        }
+        .legend-2025 {
+            background-color: #50c878;
+        }
+        .findings {
+            background: #f0f8ff;
+            padding: 20px;
+            border-radius: 10px;
+            margin-top: 30px;
+        }
+        .findings h2 {
+            color: #1a3c6e;
+            text-align: center;
+            margin-bottom: 15px;
+        }
+        .finding-item {
+            margin-bottom: 10px;
+            padding-left: 20px;
+            position: relative;
+        }
+        .finding-item:before {
+            content: "✓";
+            color: #50c878;
+            position: absolute;
+            left: 0;
+            font-weight: bold;
+        }
+        .improvement {
+            color: #50c878;
+        }
+        .concern {
+            color: #e74c3c;
+        }
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            color: #777;
+            font-size: 14px;
+        }
+        @media (max-width: 768px) {
+            .bar-chart {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Resultados del Clima Organizacional</h1>
+            <div class="subtitle">Procuraduría Fiscal del Estado<br>Comparativo 2023 vs 2025</div>
+        </header>
+
+        <div class="summary-box">
+            Este informe muestra los cambios en el clima laboral de la Procuraduría Fiscal del Estado entre 2023 y 2025. 
+            Los resultados se basan en una evaluación de diversos aspectos del entorno de trabajo, donde un puntaje más alto indica mayor riesgo o áreas de oportunidad.
+        </div>
+
+        <div class="chart-container">
+            <!-- Carga de trabajo -->
+            <div class="bar-chart">
+                <div class="chart-title">Carga de Trabajo</div>
+                <div class="bar-group">
+                    <div class="bar-label">
+                        <span>Carga mental</span>
+                        <span>2023: 8.09 → 2025: 8.84</span>
+                    </div>
+                    <div class="bar">
+                        <div class="bar bar-2023" style="width: 90%;"></div>
+                    </div>
+                    <div class="bar">
+                        <div class="bar bar-2025" style="width: 95%;"></div>
+                    </div>
+                </div>
+                <div class="bar-group">
+                    <div class="bar-label">
+                        <span>Ritmos acelerados</span>
+                        <span>2023: 4.58 → 2025: 4.70</span>
+                    </div>
+                    <div class="bar">
+                        <div class="bar bar-2023" style="width: 85%;"></div>
+                    </div>
+                    <div class="bar">
+                        <div class="bar bar-2025" style="width: 88%;"></div>
+                    </div>
+                </div>
+                <div class="bar-group">
+                    <div class="bar-label">
+                        <span>Cargas emocionales</span>
+                        <span>2023: 3.57 → 2025: 2.50</span>
+                    </div>
+                    <div class="bar">
+                        <div class="bar bar-2023" style="width: 70%;"></div>
+                    </div>
+                    <div class="bar">
+                        <div class="bar bar-2025" style="width: 50%;"></div>
+                    </div>
+                </div>
+                <div class="legend">
+                    <div class="legend-item">
+                        <div class="legend-color legend-2023"></div>
+                        <span>2023</span>
+                    </div>
+                    <div class="legend-item">
+                        <div class="legend-color legend-2025"></div>
+                        <span>2025</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Liderazgo y relaciones -->
+            <div class="bar-chart">
+                <div class="chart-title">Liderazgo y Relaciones</div>
+                <div class="bar-group">
+                    <div class="bar-label">
+                        <span>Características del liderazgo</span>
+                        <span>2023: 2.82 → 2025: 5.03</span>
+                    </div>
+                    <div class="bar">
+                        <div class="bar bar-2023" style="width: 55%;"></div>
+                    </div>
+                    <div class="bar">
+                        <div class="bar bar-2025" style="width: 90%;"></div>
+                    </div>
+                </div>
+                <div class="bar-group">
+                    <div class="bar-label">
+                        <span>Relaciones sociales</span>
+                        <span>2023: 3.76 → 2025: 3.24</span>
+                    </div>
+                    <div class="bar">
+                        <div class="bar bar-2023" style="width: 80%;"></div>
+                    </div>
+                    <div class="bar">
+                        <div class="bar bar-2025" style="width: 70%;"></div>
+                    </div>
+                </div>
+                <div class="bar-group">
+                    <div class="bar-label">
+                        <span>Violencia laboral</span>
+                        <span>2023: 6.12 → 2025: 6.70</span>
+                    </div>
+                    <div class="bar">
+                        <div class="bar bar-2023" style="width: 85%;"></div>
+                    </div>
+                    <div class="bar">
+                        <div class="bar bar-2025" style="width: 90%;"></div>
+                    </div>
+                </div>
+                <div class="legend">
+                    <div class="legend-item">
+                        <div class="legend-color legend-2023"></div>
+                        <span>2023</span>
+                    </div>
+                    <div class="legend-item">
+                        <div class="legend-color legend-2025"></div>
+                        <span>2025</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Condiciones de trabajo -->
+            <div class="bar-chart">
+                <div class="chart-title">Condiciones de Trabajo</div>
+                <div class="bar-group">
+                    <div class="bar-label">
+                        <span>Condiciones peligrosas</span>
+                        <span>2023: 2.09 → 2025: 1.62</span>
+                    </div>
+                    <div class="bar">
+                        <div class="bar bar-2023" style="width: 65%;"></div>
+                    </div>
+                    <div class="bar">
+                        <div class="bar bar-2025" style="width: 50%;"></div>
+                    </div>
+                </div>
+                <div class="bar-group">
+                    <div class="bar-label">
+                        <span>Trabajos peligrosos</span>
+                        <span>2023: 0.85 → 2025: 0.70</span>
+                    </div>
+                    <div class="bar">
+                        <div class="bar bar-2023" style="width: 50%;"></div>
+                    </div>
+                    <div class="bar">
+                        <div class="bar bar-2025" style="width: 40%;"></div>
+                    </div>
+                </div>
+                <div class="bar-group">
+                    <div class="bar-label">
+                        <span>Insuficiente capacitación</span>
+                        <span>2023: 2.21 → 2025: 1.84</span>
+                    </div>
+                    <div class="bar">
+                        <div class="bar bar-2023" style="width: 75%;"></div>
+                    </div>
+                    <div class="bar">
+                        <div class="bar bar-2025" style="width: 65%;"></div>
+                    </div>
+                </div>
+                <div class="legend">
+                    <div class="legend-item">
+                        <div class="legend-color legend-2023"></div>
+                        <span>2023</span>
+                    </div>
+                    <div class="legend-item">
+                        <div class="legend-color legend-2025"></div>
+                        <span>2025</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Reconocimiento y estabilidad -->
+            <div class="bar-chart">
+                <div class="chart-title">Reconocimiento y Estabilidad</div>
+                <div class="bar-group">
+                    <div class="bar-label">
+                        <span>Retroalimentación de desempeño</span>
+                        <span>2023: 1.76 → 2025: 2.11</span>
+                    </div>
+                    <div class="bar">
+                        <div class="bar bar-2023" style="width: 55%;"></div>
+                    </div>
+                    <div class="bar">
+                        <div class="bar bar-2025" style="width: 65%;"></div>
+                    </div>
+                </div>
+                <div class="bar-group">
+                    <div class="bar-label">
+                        <span>Reconocimiento y compensación</span>
+                        <span>2023: 3.91 → 2025: 4.27</span>
+                    </div>
+                    <div class="bar">
+                        <div class="bar bar-2023" style="width: 80%;"></div>
+                    </div>
+                    <div class="bar">
+                        <div class="bar bar-2025" style="width: 85%;"></div>
+                    </div>
+                </div>
+                <div class="bar-group">
+                    <div class="bar-label">
+                        <span>Inestabilidad laboral</span>
+                        <span>2023: 2.55 → 2025: 2.35</span>
+                    </div>
+                    <div class="bar">
+                        <div class="bar bar-2023" style="width: 80%;"></div>
+                    </div>
+                    <div class="bar">
+                        <div class="bar bar-2025" style="width: 75%;"></div>
+                    </div>
+                </div>
+                <div class="legend">
+                    <div class="legend-item">
+                        <div class="legend-color legend-2023"></div>
+                        <span>2023</span>
+                    </div>
+                    <div class="legend-item">
+                        <div class="legend-color legend-2025"></div>
+                        <span>2025</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="findings">
+            <h2>Principales Hallazgos</h2>
+            <div class="finding-item improvement">
+                <strong>Mejoras significativas:</strong> Disminución en condiciones peligrosas, trabajos peligrosos, cargas emocionales y falta de capacitación.
+            </div>
+            <div class="finding-item concern">
+                <strong>Áreas de atención:</strong> Aumento en carga mental, ritmos de trabajo acelerados, características del liderazgo y violencia laboral.
+            </div>
+            <div class="finding-item improvement">
+                <strong>Estabilidad positiva:</strong> La jornada de trabajo y la relación trabajo-familia se mantienen estables con ligera mejora.
+            </div>
+            <div class="finding-item concern">
+                <strong>Desafíos en liderazgo:</strong> La percepción sobre el liderazgo empeoró notablemente, requiriendo atención prioritaria.
+            </div>
+            <div class="finding-item improvement">
+                <strong>Reconocimiento:</strong> Se observa una leve mejora en el reconocimiento al desempeño y retroalimentación.
+            </div>
+        </div>
+
+        <footer>
+            Fuente: Procuraduría Fiscal del Estado - Evaluación NOM-035<br>
+            Nota: Los valores representan niveles de riesgo o percepción en cada categoría. Un valor más alto indica mayor riesgo o área de oportunidad.
+        </footer>
+    </div>
+</body>
+</html>
